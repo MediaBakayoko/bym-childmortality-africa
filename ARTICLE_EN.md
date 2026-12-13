@@ -4,12 +4,12 @@
 
 ## Research Question
 Which territories exhibit a statistically significant excess of child mortality risk, beyond
-what raw rate rankings can tell us, once spatial correlation between neighboring regions and
+what raw rate rankings can tell us, once spatial correlation between neighboring districts and
 sampling uncertainty are properly accounted for ?
 
 ## Data
 - **DHS Cote d'Ivoire 2021** (DHS-8) : individual-level birth history microdata, aggregated and
-  survey-weighted at the regional level (14 administrative regions).
+  survey-weighted at the districtal level (14 administrative districts).
 - **GADM 4.1 (level 1)** : administrative boundaries and spatial adjacency structure (Queen
   contiguity, via `libpysal`).
 
@@ -30,16 +30,16 @@ Four complementary approaches were implemented and compared :
 
 Covariates used in SAR/SEM : percentage of households in the two poorest wealth quintiles,
 percentage of mothers with no education, percentage of rural population (all aggregated from
-DHS individual microdata at the regional level).
+DHS individual microdata at the districtal level).
 
 ## Key Results
 
 National crude child mortality rate : **65.5 per 1,000 live births**.
 
-**Three regions show a statistically significant excess risk** (95% credible interval entirely
+**Three districts show a statistically significant excess risk** (95% credible interval entirely
 above 1, from the BYM model) :
 
-| Region | BYM Relative Risk | 95% CI |
+| District | BYM Relative Risk | 95% CI |
 |---|---|---|
 | Denguélé | 1.51 | [1.24, 1.80] |
 | Woroba | 1.46 | [1.18, 1.77] |
@@ -54,8 +54,8 @@ pattern is explained by the observable covariates (poverty, maternal education, 
 rather than unobserved spatially structured factors.
 
 **Methodological note** : SMR and BYM estimates are closely aligned in this dataset (see
-`reports/figures/model_comparison_plot.png`), because regional sample sizes are large enough
-(approx. 450-1,080 births per region) that Bayesian shrinkage has a limited effect. BYM would
+`reports/figures/model_comparison_plot.png`), because districtal sample sizes are large enough
+(approx. 450-1,080 births per district) that Bayesian shrinkage has a limited effect. BYM would
 provide a larger correction in settings with smaller administrative units or sparser data (e.g.
 district-level analysis), which is a relevant consideration for future extensions of this work.
 
@@ -68,12 +68,12 @@ neighboring areas. SAR/SEM remain useful as a robustness check and to quantify h
 spatial pattern is explained by observed covariates versus residual spatial structure.
 
 ## Limitations
-- Only 14 spatial units (Ivorian DHS regions) : statistical power for BYM increases with more
+- Only 14 spatial units (Ivorian DHS districts) : statistical power for BYM increases with more
   units. A request to extend this analysis to six additional West African countries (Benin,
   Burkina Faso, Cameroon, Ghana, Mali, Senegal) has been submitted to the DHS Program and is
   under review.
 - DHS GPS cluster coordinates are randomly displaced to protect respondent confidentiality ;
-  analysis is therefore conducted at the regional level, not at exact cluster locations.
+  analysis is therefore conducted at the districtal level, not at exact cluster locations.
 - Without a C/C++ compiler available on the execution machine, MCMC sampling ran in pure-Python
   mode (PyTensor), substantially slower than with native compilation. Functional, but a relevant
   constraint for the planned multi-country extension (longer compute time expected).
@@ -94,5 +94,5 @@ Media Marcel Bakayoko. Geospatial Data / Agri-Data / GeoAI / M&E Expert.
 
 ## Data License
 DHS Program : academic/research use under the DHS data use agreement, redistribution of
-individual-level microdata prohibited (only region-level aggregates are versioned here). GADM
+individual-level microdata prohibited (only district-level aggregates are versioned here). GADM
 4.1 : free for non-commercial use.

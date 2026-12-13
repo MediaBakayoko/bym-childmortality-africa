@@ -61,7 +61,7 @@ def run():
     for i, name in enumerate(gdf["NAME_1"]):
         ax.annotate(name, (centroids.iloc[i].x, centroids.iloc[i].y), fontsize=7.5, fontweight="bold",
                     ha="center", bbox=dict(boxstyle="round,pad=0.15", facecolor="white", alpha=0.8, edgecolor="none"))
-    ax.set_title("Structure de voisinage spatial (contiguite Queen)\nRegions de Cote d'Ivoire, base pour le modele BYM")
+    ax.set_title("Structure de voisinage spatial (contiguite Queen)\nDistricts de Cote d'Ivoire, base pour le modele BYM")
     ax.set_axis_off()
     plt.tight_layout()
     plt.savefig(os.path.join(MAP_DIR, "adjacency_structure.png"), dpi=200)

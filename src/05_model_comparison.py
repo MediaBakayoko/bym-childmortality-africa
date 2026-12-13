@@ -113,7 +113,7 @@ def run():
     ax.set_xticks(x)
     ax.set_xticklabels(comparison["region_nom"], rotation=45, ha="right")
     ax.set_ylabel("Risque relatif / SMR")
-    ax.set_title("Comparaison SMR brut vs BYM (risque relatif corrige)\nMortalite infantile par region, Cote d'Ivoire DHS 2021")
+    ax.set_title("Comparaison SMR brut vs BYM (risque relatif corrige)\nMortalite infantile par district, Cote d'Ivoire DHS 2021")
     ax.legend()
     plt.tight_layout()
     plt.savefig(os.path.join(FIG_DIR, "model_comparison_plot.png"), dpi=180)

@@ -42,7 +42,7 @@ def run():
                     fontweight="bold", ha="center", va="center",
                     bbox=dict(boxstyle="round,pad=0.15", facecolor="white", alpha=0.85, edgecolor="none"))
 
-    ax.set_title("Risque relatif de mortalite infantile par region (modele BYM)\n"
+    ax.set_title("Risque relatif de mortalite infantile par district (modele BYM)\n"
                   "Cote d'Ivoire, DHS 2021. * = exces de risque statistiquement significatif (IC95%)",
                   fontsize=13, fontweight="bold")
     ax.set_axis_off()

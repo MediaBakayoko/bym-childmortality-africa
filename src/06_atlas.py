@@ -42,7 +42,7 @@ def run():
 
     # Carte 1 : taux brut de mortalite
     fig, ax = plt.subplots(figsize=(10, 10))
-    labeled_map(ax, gdf, "taux_mortalite_pour1000", "Taux de mortalite infantile brut\n(pour 1000 naissances, DHS 2021)")
+    labeled_map(ax, gdf, "taux_mortalite_pour1000", "Taux de mortalite infantile brut\n(pour 1000 naissances, DHS 2021, par district)")
     plt.tight_layout()
     plt.savefig(os.path.join(MAP_DIR, "atlas_taux_brut.png"), dpi=200, bbox_inches="tight")
     plt.close()
