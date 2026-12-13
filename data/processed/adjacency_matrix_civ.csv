@@ -1,0 +1,15 @@
+NAME_1,Abidjan,Bas-Sassandra,Comoé,Denguélé,Gôh-Djiboua,Lacs,Lagunes,Montagnes,Sassandra-Marahoué,Savanes,ValléeduBandama,Woroba,Yamoussoukro,Zanzan
+Abidjan,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+Bas-Sassandra,0,0,0,0,1,0,1,1,1,0,0,0,0,0
+Comoé,1,0,0,0,0,1,1,0,0,0,0,0,0,1
+Denguélé,0,0,0,0,0,0,0,0,0,1,0,1,0,0
+Gôh-Djiboua,0,1,0,0,0,1,1,0,1,0,0,0,1,0
+Lacs,0,0,1,0,1,0,1,0,1,0,1,0,1,1
+Lagunes,1,1,1,0,1,1,0,0,0,0,0,0,0,0
+Montagnes,0,1,0,0,0,0,0,0,1,0,0,1,0,0
+Sassandra-Marahoué,0,1,0,0,1,1,0,1,0,0,1,1,1,0
+Savanes,0,0,0,1,0,0,0,0,0,0,1,1,0,1
+ValléeduBandama,0,0,0,0,0,1,0,0,1,1,0,1,0,1
+Woroba,0,0,0,1,0,0,0,1,1,1,1,0,0,0
+Yamoussoukro,0,0,0,0,1,1,0,0,1,0,0,0,0,0
+Zanzan,0,0,1,0,0,1,0,0,0,1,1,0,0,0

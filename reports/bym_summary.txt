@@ -1,0 +1,13 @@
+Modele BYM - mortalite infantile, Cote d'Ivoire (DHS 2021)
+Taux national brut : 65.5 pour 1000 naissances
+
+                mean     sd  hdi_3%  hdi_97%  mcse_mean  mcse_sd  ess_bulk  ess_tail  r_hat
+alpha0        -0.142  0.164  -0.461    0.156      0.003    0.003    2702.0    1867.0    1.0
+sigma_spatial  1.200  0.258   0.728    1.661      0.006    0.005    1870.0    1935.0    1.0
+sigma_iid      0.572  0.147   0.328    0.828      0.004    0.004    1802.0    2091.0    1.0
+
+Regions avec exces de risque significatif (IC95% > 1) :
+region_nom  risque_relatif_bym
+  Denguélé            1.507203
+    Woroba            1.457359
+ Montagnes            1.303048
