@@ -63,10 +63,28 @@ python src/01_prepare_data.py
 python src/02_spatial_weights.py
 python src/03_bym_model.py
 python src/04_mapping.py
+python src/05_model_comparison.py
+python src/06_atlas.py
 ```
 
-## Article complet
-Voir [`ARTICLE.md`](ARTICLE.md).
+## Comparaison de modeles
+Au-dela du BYM, ce depot compare quatre approches (SMR brut, SAR, SEM, BYM) pour montrer
+l'effet du choix methodologique sur l'estimation finale. Voir
+`reports/model_comparison.csv`, `reports/model_comparison_summary.txt` et
+`reports/figures/model_comparison_plot.png`. SAR trouve une autocorrelation spatiale moderee sur
+le taux brut (rho=0,345), tandis que SEM trouve une autocorrelation residuelle quasi nulle une
+fois les covariables incluses (lambda=-0,035), ce qui suggere que l'essentiel du pattern spatial
+est explique par les covariables observees (pauvrete, instruction maternelle, ruralite) plutot
+que par des facteurs spatiaux non observes.
+
+## Atlas cartographique
+En complement de la carte de risque BYM (`reports/maps/bym_risk_map.png`), un atlas plus large
+est disponible : taux bruts (`atlas_taux_brut.png`), structure de voisinage
+(`adjacency_structure.png`), et covariables regionales (`atlas_covariables.png` : pauvrete,
+instruction maternelle, ruralite).
+
+## Rapport scientifique
+Voir [`ARTICLE.md`](ARTICLE.md) (francais) et [`ARTICLE_EN.md`](ARTICLE_EN.md) (anglais).
 
 ## Auteur
 Media Marcel Bakayoko. Expert geomatique / donnees geospatiales & agricoles / GeoAI / Suivi-Evaluation.

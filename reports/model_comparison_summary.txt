@@ -1,0 +1,28 @@
+Comparaison de modeles - mortalite infantile Cote d'Ivoire (DHS 2021)
+
+SAR (Spatial Lag Model) : rho = 0.345, pseudo-R2 = 0.646
+SEM (Spatial Error Model) : lambda = -0.035, pseudo-R2 = 0.606
+
+Note methodologique : SAR et SEM sont des modeles de regression lineaire sur
+des taux agreges (approprie pour une variable continue), tandis que BYM est un
+modele hierarchique bayesien specifiquement concu pour des donnees de comptage
+(Poisson), avec un lissage spatial adapte aux petits effectifs. Pour une variable
+de comptage comme le nombre de deces, BYM est methodologiquement plus adapte que
+SAR/SEM, mais la comparaison illustre bien l'effet de la structure spatiale sur
+l'estimation finale, quelle que soit l'approche choisie.
+
+        region_nom  taux_mortalite_pour1000  smr_brut  sar_predit  sem_predit  risque_relatif_bym  RR_IC95_bas  RR_IC95_haut  pct_quintile_pauvre  pct_mere_sans_instruction  pct_rural
+          Denguélé                   98.934     1.513      86.803      83.509               1.507        1.240         1.795               54.074                     84.537     63.981
+            Woroba                  104.882     1.465      83.716      84.190               1.457        1.175         1.774               65.160                     82.800     67.255
+         Montagnes                   81.532     1.308      70.568      66.871               1.303        1.055         1.578               68.504                     66.339     65.650
+Sassandra-Marahoué                   73.514     1.181      72.721      74.174               1.175        0.929         1.447               71.754                     69.277     63.330
+           Savanes                   69.827     1.046      90.235      91.305               1.043        0.799         1.324               60.513                     84.230     58.313
+   ValléeduBandama                   60.118     1.037      65.435      63.316               1.037        0.772         1.349               51.524                     66.898     60.526
+              Lacs                   58.446     0.884      39.505      40.783               0.881        0.622         1.176               52.895                     53.521     68.232
+       Gôh-Djiboua                   57.947     0.879      53.437      56.612               0.875        0.632         1.160               48.633                     64.317     62.878
+     Bas-Sassandra                   50.996     0.784      59.248      59.177               0.789        0.581         1.037               63.447                     62.469     66.015
+           Abidjan                   54.097     0.732      44.830      47.562               0.731        0.494         1.007                4.633                     43.610     17.572
+      Yamoussoukro                   39.677     0.624      47.450      41.190               0.640        0.396         0.934               24.946                     47.957     43.226
+            Zanzan                   41.571     0.615      62.447      66.826               0.624        0.410         0.870               63.881                     70.299     68.657
+           Lagunes                   34.196     0.547      37.734      36.757               0.560        0.362         0.795               45.970                     48.955     62.239
+             Comoé                   31.464     0.419      43.073      44.966               0.445        0.257         0.685               33.137                     57.255     57.059
